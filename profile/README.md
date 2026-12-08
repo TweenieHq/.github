@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tweenie-logo-white.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tweenie-logo.png">
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/tweenie-logo-white.png">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/tweenie-logo.png">
     <img alt="Tweenie" src="./assets/tweenie-logo.png" width="360">
   </picture>
 </p>
