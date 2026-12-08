@@ -15,6 +15,10 @@
 
 ---
 
+[![Watch the video](https://img.youtube.com/vi/8PzQBYLFqr4/maxresdefault.jpg)](https://www.youtube.com/watch?v=8PzQBYLFqr4)
+
+---
+
 ## Why Tweenie
 
 Lottie showed that designers' animations belong in products. Tweenie is the next generation: more of
